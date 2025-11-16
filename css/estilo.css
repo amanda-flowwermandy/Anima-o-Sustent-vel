@@ -138,6 +138,11 @@ footer {
     .text{
         font-size: 15px;
     }
+    .foto2{
+        background-image: url(../imagens/background.jpg);
+        left: 100%;
+        animation: mover 2s ease 4s 4;
+    }
 }
 
    
